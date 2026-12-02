@@ -28,7 +28,7 @@ isinitialized() {
 
 # Reusable generic database initialization function
 init() {
-	options='--auth-host=password --auth-local=trust --encoding=UTF8 --locale=C --no-instructions --username=postgres'
+	options='--auth-host=password --auth-local=trust --encoding=UTF8 --locale-provider=builtin --locale=C.UTF-8 --no-instructions --username=postgres'
 	unparsed=''
 
 	while [ -n "${1:-}" ]; do
